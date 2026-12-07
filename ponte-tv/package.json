@@ -1,0 +1,8 @@
+{
+  "name": "ponte-tv",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node ponte.js", "test": "node --test" },
+  "dependencies": { "ws": "^8.18.0" }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "alexa-agente",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "functions-framework --target=alexa --port=8791",
+    "test": "node --test",
+    "modelo": "node ../skill/gerar-modelo.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@google-cloud/functions-framework": "^5.0.5",
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-express-adapter": "^2.14.0",
+    "ask-sdk-model": "^1.86.0"
+  }
+}

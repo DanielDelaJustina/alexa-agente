@@ -1,0 +1,320 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "minha inteligência",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "FalaIntent",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery",
+              "samples": [
+                "{fala}"
+              ]
+            }
+          ],
+          "samples": [
+            "pergunta {fala}",
+            "eu quero saber {fala}",
+            "me diga {fala}",
+            "me fala {fala}"
+          ]
+        },
+        {
+          "name": "FalaQual",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "qual {fala}"
+          ]
+        },
+        {
+          "name": "FalaQuais",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "quais {fala}"
+          ]
+        },
+        {
+          "name": "FalaQuem",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "quem {fala}"
+          ]
+        },
+        {
+          "name": "FalaQuando",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "quando {fala}"
+          ]
+        },
+        {
+          "name": "FalaQuanto",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "quanto {fala}"
+          ]
+        },
+        {
+          "name": "FalaQuantos",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "quantos {fala}"
+          ]
+        },
+        {
+          "name": "FalaOnde",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "onde {fala}"
+          ]
+        },
+        {
+          "name": "FalaComo",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "como {fala}"
+          ]
+        },
+        {
+          "name": "FalaPorque",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "por que {fala}"
+          ]
+        },
+        {
+          "name": "FalaOque",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "o que {fala}"
+          ]
+        },
+        {
+          "name": "FalaQue",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "que {fala}"
+          ]
+        },
+        {
+          "name": "FalaVai",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "vai {fala}"
+          ]
+        },
+        {
+          "name": "FalaTem",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "tem {fala}"
+          ]
+        },
+        {
+          "name": "FalaPosso",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "posso {fala}"
+          ]
+        },
+        {
+          "name": "FalaPesquise",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "pesquise {fala}"
+          ]
+        },
+        {
+          "name": "FalaProcure",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "procure {fala}"
+          ]
+        },
+        {
+          "name": "FalaExplique",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "explique {fala}"
+          ]
+        },
+        {
+          "name": "FalaConte",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "conte {fala}"
+          ]
+        },
+        {
+          "name": "FalaLembre",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "lembre {fala}"
+          ]
+        },
+        {
+          "name": "FalaTeste",
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "teste {fala}"
+          ]
+        }
+      ],
+      "types": []
+    },
+    "dialog": {
+      "delegationStrategy": "SKILL_RESPONSE",
+      "intents": [
+        {
+          "name": "FalaIntent",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "fala",
+              "type": "AMAZON.SearchQuery",
+              "confirmationRequired": false,
+              "elicitationRequired": true,
+              "prompts": {
+                "elicitation": "Elicit.Fala"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "prompts": [
+      {
+        "id": "Elicit.Fala",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "Pode falar."
+          }
+        ]
+      }
+    ]
+  }
+}

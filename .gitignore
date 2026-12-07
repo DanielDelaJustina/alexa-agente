@@ -1,0 +1,16 @@
+node_modules/
+.env*
+*.log
+
+# Android: build, configuração do Firebase e o app gerado (o .apk leva a chave do app dentro)
+.gradle/
+build/
+*.apk
+google-services.json
+local.properties
+
+# Acessos locais (nunca devem estar aqui, mas por garantia)
+.ponte-tv/
+.ponte-whats/
+chave*.json
+*.pem

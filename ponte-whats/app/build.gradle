@@ -1,0 +1,41 @@
+plugins {
+    id "com.android.application"
+    id "com.google.gms.google-services"
+}
+
+// A chave e o endereço do servidor ficam fora do projeto (infra/criar-whats.mjs) e entram no app na hora de gerar.
+def pasta = new File(System.getProperty("user.home"), ".ponte-whats")
+def chave = new File(pasta, "chave.txt").exists() ? new File(pasta, "chave.txt").text.trim() : ""
+def servidor = new File(pasta, "servidor.txt").exists() ? new File(pasta, "servidor.txt").text.trim() : ""
+
+android {
+    namespace "br.casa.ponte.whats"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "br.casa.ponte.whats"
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        buildConfigField "String", "CHAVE", "\"${chave}\""
+        buildConfigField "String", "SERVIDOR", "\"${servidor}\""
+    }
+    buildFeatures { buildConfig true }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation platform("com.google.firebase:firebase-bom:33.7.0")
+    implementation "com.google.firebase:firebase-messaging"
+    implementation "androidx.core:core:1.13.1"
+}
